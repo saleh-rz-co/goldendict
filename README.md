@@ -1,5 +1,9 @@
 ## Introduction
 
+**Install binary of 1.5.1 from "__binary".**
+
+---
+
 <b>GoldenDict</b> is a feature-rich dictionary lookup program, supporting multiple dictionary formats (StarDict/Babylon/Lingvo/Dictd/AARD/MDict/SDict) and online dictionaries, featuring perfect article rendering with the complete markup, illustrations and other content retained, and allowing you to type in words without any accents or correct case.
 
 ## Requirements
