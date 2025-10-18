@@ -1,0 +1,4 @@
+cp goldendict /usr/local/bin
+cp goldendict.png /usr/share/pixmaps/
+cp org.goldendict.GoldenDict.metainfo.xml /usr/share/metainfo/
+cp org.goldendict.GoldenDict.desktop /usr/share/applications
